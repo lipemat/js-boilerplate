@@ -25,6 +25,7 @@ if ( 'object' === typeof ( packageConfig.certificates ) ) {
 
 const config: Configuration = {
 	allowedHosts: 'all',
+	allowedOrigins: 'all',
 	client: {
 		logging: 'warn',
 		overlay: {
